@@ -28,7 +28,7 @@ BASELINE = HERE / "baseline.json"
 
 # ------------------------------------------------------------------------------------------------ 1 · settings
 MODEL = "openai:gpt-4.1"   # the LLM that writes the answers
-K = 6                      # chunks per question
+K = 1                     # chunks per question
 
 JUDGE_MODEL = "gpt-4.1"    # the RAGAS judge (stage 3)
 RAGAS_SAMPLE = ["q001", "q019", "q027", "q035", "q042", "p003"]   # answered cases, one of each kind: fact, table,
