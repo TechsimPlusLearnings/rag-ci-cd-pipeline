@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+ragas>=0.4                          # stage 3: the LLM-judge metrics (video 2.9)
+openai
+langchain-cohere
+langchain-community
+langchain-qdrant
+langchain-text-splitters
+qdrant-client
+pymupdf
+pandas
+tabulate
+python-dotenv

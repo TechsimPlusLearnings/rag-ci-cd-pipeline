@@ -1,0 +1,12 @@
+{
+  "no_leak": 1.0,
+  "hit": 1.0,
+  "recall": 1.0,
+  "refusal_ok": 1.0,
+  "key_facts": 1.0,
+  "cited": 1.0,
+  "faithfulness": 1.0,
+  "answer_relevancy": 0.88,
+  "context_precision": 0.914,
+  "context_recall": 0.833
+}
